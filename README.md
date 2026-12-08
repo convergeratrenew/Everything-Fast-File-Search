@@ -26,3 +26,4 @@
 Ready to speed up your file searching workflow? Get the latest version from the official release page:
 
 👉 **[Download from Releases](../../releases)**
+ 
